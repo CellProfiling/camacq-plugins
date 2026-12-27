@@ -39,7 +39,7 @@ wheels = [
 
 [[package]]
 name = "camacq"
-version = "0.10.1"
+version = "0.10.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorlog" },
@@ -53,9 +53,9 @@ dependencies = [
     { name = "voluptuous" },
     { name = "xmltodict" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/98/42/6533b35522b1132d3609c3a56598e9a65885ed3274bb844e245a67384f92/camacq-0.10.1.tar.gz", hash = "sha256:897e98bcfa6a91df3caadcd32ba88b253261b3d469cf8f7478ac39d288f1a712", size = 45865, upload-time = "2026-08-30T07:40:58.296Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/47/81386b25f79876d9fcfe71959c5ed067ca22196b577c8e4c105997140c13/camacq-0.10.2.tar.gz", hash = "sha256:e48f67c67e9514195242b688e600ecbc1e8eec7814836dc1e3d83285001eacf4", size = 45917, upload-time = "2026-12-22T20:45:51.365Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/60/4a/9eeb68954710be116f9309a3d4d9871e6220d25de3bc37ccb8269918ccfd/camacq-0.10.1-py3-none-any.whl", hash = "sha256:bb4e0c2b24cf26e2f880f8bd2d6347fe6288f47778853665b8a7abf5707cd531", size = 44553, upload-time = "2026-08-30T07:40:56.969Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/6e/2f2ec43a4e7a6983ddfe2220108245385f33b41d2f324f6bb5611f5341b7/camacq-0.10.2-py3-none-any.whl", hash = "sha256:963a90c5654214cfd34bcb55b300236ba1aea7406b0b64bf16abedab4efe5d2e", size = 44555, upload-time = "2026-12-22T20:45:50.153Z" },
 ]
 
 [[package]]
