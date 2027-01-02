@@ -41,7 +41,7 @@ entry-points."camacq.plugins".production = "camacqplugins.production"
 dev = [
   "codespell==2.4.3",
   "copier==9.19.1",
-  "pandas-stubs==3.1.0.261029",
+  "pandas-stubs==3.1.2.261202",
   "prek==0.6.1",
   "pytest==9.2.0",
   "pytest-asyncio==1.5.0",
